@@ -40,11 +40,43 @@ video {
 		justify-content: space-between;
 		padding: 1rem;
 		color: #fff;
-		
+		font-size: 1.5rem;
+
+		button {
+			background: transparent;
+			border: none;
+			color: #fff;
+			font-size: 1.5rem;
+			
+		}
     
 	}
 }
+side_sections {
+	display: flex;
+	justify-content: space-between;
+	padding: 1rem;
+	color: #fff;
 
+	left_section {
+		display: flex;
+		gap: 1rem;
+
+		middle_section {
+			width: 40px;
+			height: 40px;
+			border: 2px solid #fff;
+			border-radius: 50%;
+		}
+
+		right_section {
+			width: 40px;
+			height: 40px;
+			background-color: #fff;
+			border-radius: 50%;
+		}
+	}
+}
 /* Footer */
 
 footer {
