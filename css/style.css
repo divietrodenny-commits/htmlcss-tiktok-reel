@@ -36,8 +36,12 @@ video {
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
 	nav {
-    padding: 5rem;
-	border: #fff;
+		display: flex;
+		justify-content: space-between;
+		padding: 1rem;
+		color: #fff;
+		
+    
 	}
 }
 
