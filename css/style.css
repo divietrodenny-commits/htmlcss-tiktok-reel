@@ -7,6 +7,7 @@
 body {
 	margin: 0 auto;
 	font-family: 'TikTok Sans', sans-serif;
+	max-width: 512px;
 }
 
 video {
@@ -52,20 +53,22 @@ video {
     
 	}
 }
-side_sections {
+.side_sections {
 	display: flex;
-	justify-content: space-between;
+	justify-content: center;
+	gap: 1rem;
 	padding: 1rem;
-	color: #fff;
+	font-size: 1rem;
 
 	left_section {
-		display: flex;
-		gap: 1rem;
+		color: #ffffff21;
 
+
+		}
 		middle_section {
 			width: 40px;
 			height: 40px;
-			border: 2px solid #fff;
+			background-color: #ffffff00;
 			border-radius: 50%;
 		}
 
@@ -76,7 +79,7 @@ side_sections {
 			border-radius: 50%;
 		}
 	}
-}
+
 /* Footer */
 
 footer {
@@ -92,13 +95,21 @@ footer {
 
 /* Sidebar */
 .sidebar {
-	padding: 0 16px;
+	padding: 0px 10px;
 	position: absolute;
 	right: 0;
 	top: 40%;
 
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
+	display: flex;
+	img {
+		justify-content: left;
+		width: 40px;
+		height: 40px;
+		border-radius: 50%;
+		
+	}
 }
 
 /* ---------------------
