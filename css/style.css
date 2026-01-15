@@ -18,7 +18,8 @@ video {
 }
 
 .reel-page {
-	height: 100vh; /* ti incuriosisce? */
+	height: 100vh;
+	/* ti incuriosisce? */
 	max-width: 512px;
 	min-width: 400px;
 	position: relative;
@@ -34,6 +35,10 @@ video {
 
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
+	nav {
+    padding: 5rem;
+	border: #fff;
+	}
 }
 
 /* Footer */
