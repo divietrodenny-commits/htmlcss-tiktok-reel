@@ -48,11 +48,12 @@ video {
 			border: none;
 			color: #fff;
 			font-size: 1.5rem;
-			
+
 		}
-    
+
 	}
 }
+
 .side_sections {
 	display: flex;
 	justify-content: center;
@@ -64,21 +65,22 @@ video {
 		color: #ffffff21;
 
 
-		}
-		middle_section {
-			width: 40px;
-			height: 40px;
-			background-color: #ffffff00;
-			border-radius: 50%;
-		}
-
-		right_section {
-			width: 40px;
-			height: 40px;
-			background-color: #fff;
-			border-radius: 50%;
-		}
 	}
+
+	middle_section {
+		width: 40px;
+		height: 40px;
+		background-color: #ffffff00;
+		border-radius: 50%;
+	}
+
+	right_section {
+		width: 40px;
+		height: 40px;
+		background-color: #fff;
+		border-radius: 50%;
+	}
+}
 
 /* Footer */
 
@@ -103,13 +105,27 @@ footer {
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
 	display: flex;
+
 	img {
 		justify-content: left;
-		width: 40px;
-		height: 40px;
+		width: 50px;
+		height: 50px;
 		border-radius: 50%;
-		
+		border: 2px solid #fff;
+
 	}
+
+}
+
+.plus_button {
+position: absolute;
+border-radius: 50%;
+justify-content: center;
+color: #ce3333;
+width: 10px 10px;
+align-items: center;
+	 
+
 }
 
 /* ---------------------
