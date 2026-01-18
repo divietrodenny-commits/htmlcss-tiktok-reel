@@ -7,7 +7,6 @@
 body {
 	margin: 0 auto;
 	font-family: 'TikTok Sans', sans-serif;
-	max-width: 512px;
 }
 
 video {
@@ -19,8 +18,7 @@ video {
 }
 
 .reel-page {
-	height: 100vh;
-	/* ti incuriosisce? */
+	height: 100vh; /* ti incuriosisce? */
 	max-width: 512px;
 	min-width: 400px;
 	position: relative;
@@ -36,50 +34,6 @@ video {
 
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
-	nav {
-		display: flex;
-		justify-content: space-between;
-		padding: 1rem;
-		color: #fff;
-		font-size: 1.5rem;
-
-		button {
-			background: transparent;
-			border: none;
-			color: #fff;
-			font-size: 1.5rem;
-
-		}
-
-	}
-}
-
-.side_sections {
-	display: flex;
-	justify-content: center;
-	gap: 1rem;
-	padding: 1rem;
-	font-size: 1rem;
-
-	left_section {
-		color: #ffffff21;
-
-
-	}
-
-	middle_section {
-		width: 40px;
-		height: 40px;
-		background-color: #ffffff00;
-		border-radius: 50%;
-	}
-
-	right_section {
-		width: 40px;
-		height: 40px;
-		background-color: #fff;
-		border-radius: 50%;
-	}
 }
 
 /* Footer */
@@ -97,42 +51,20 @@ footer {
 
 /* Sidebar */
 .sidebar {
-	padding: 0px 10px;
+	padding: 0 16px;
 	position: absolute;
 	right: 0;
 	top: 40%;
 
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
-	display: flex;
-
-	img {
-		justify-content: left;
-		width: 50px;
-		height: 50px;
-		border-radius: 50%;
-		border: 2px solid #fff;
-
-	}
-
-}
-
-.plus_button {
-position: absolute;
-border-radius: 50%;
-justify-content: center;
-color: #ce3333;
-width: 10px 10px;
-align-items: center;
-	 
-
 }
 
 /* ---------------------
 Regole per evidenziare i blocchi 
 da rimuovere una volta concluso
 --------------------- */
-.debug footer {
+/* .debug footer {
 	min-height: 100px;
 	border: 2px dashed #fff;
 }
@@ -146,6 +78,6 @@ da rimuovere una volta concluso
 .debug .reel-header {
 	min-height: 50px;
 	border: 2px dashed #fff;
-}
+} */
 
 /* --------------------- */

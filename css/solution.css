@@ -1,0 +1,19 @@
+header.reel-header {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+a {
+    text-decoration: none;
+    color: white;
+ }
+}
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    padding: 1rem
+  
+ }
+
+   
