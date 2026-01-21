@@ -1,19 +1,285 @@
-header.reel-header {
-    display: flex;
-    justify-content: space-between;
-    color: white;
-a {
-    text-decoration: none;
-    color: white;
- }
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-ul {
-    list-style-type: none;
-    display: flex;
-    gap: 1rem;
-    justify-content: space-between;
-    padding: 1rem
-  
- }
 
-   
+/* Base */
+body {
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "TikTok Sans", system-ui, sans-serif;
+}
+
+/* Contenitore principale */
+.reel-page {
+  position: relative;
+  width: 512px;
+  max-width: 100%;
+  height: 945px;
+  max-height: 100vh;
+  overflow: hidden;
+  color: #fff;
+}
+
+/* Video di sfondo */
+.reel-page > video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay gradiente in alto e in basso */
+.reel-page::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 180px;
+  background: linear-gradient(to top, rgba(0,0,0,0.95), rgba(0,0,0,0));
+  z-index: 1;
+}
+
+.reel-page::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 120px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.9), rgba(0,0,0,0));
+  z-index: 1;
+}
+
+/* HEADER */
+.reel-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 0 16px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 2;
+}
+
+.reel-header .left,
+.reel-header .right {
+  font-size: 1.4rem;
+}
+
+.reel-header .middle ul {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+}
+
+.reel-header .middle li a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.8);
+  font-size: 0.9rem;
+}
+
+/* pallino di notifica su "Seguiti" */
+.reel-header .middle li.has-dot {
+  position: relative;
+}
+
+.reel-header .middle li.has-dot::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #fe2c55;
+}
+
+/* underline sotto "Per te" */
+.reel-header .middle li.active a {
+  position: relative;
+  color: #fff;
+}
+
+.reel-header .middle li.active a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -4px;
+  width: 80%;
+  height: 2px;
+  border-radius: 999px;
+  background-color: #fff;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-20%); 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  z-index: 2;
+}
+
+
+/* Avatar + cerchio + */
+.avatar {
+  position: relative;
+  display: inline-block;
+}
+
+.avatar img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  object-fit: cover;
+}
+
+.plus_circle {
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fe2c55;
+  color: #fff;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Colonna icone */
+.side_icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.side_icons button {
+  background: none;
+  border: none;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.side_icons i {
+  font-size: 1.5rem;
+}
+
+.side_icons span {
+  font-size: 0.7rem;
+}
+
+/* FOOTER  */
+.reel-footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.25rem 0.75rem 0.5rem;
+  z-index: 3;
+}
+
+/* bottom nav */
+.bottom-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bottom-nav a {
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;   
+  align-items: center;
+  font-size: 0.7rem;
+}
+
+.bottom-nav a i {
+  font-size: 1.3rem;
+  margin-top: 2px;
+}
+
+
+/* bottone centrale effetto TikTok */
+.center-btn {
+  position: relative;
+  width: 54px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.center-btn-bg {
+  position: absolute;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #25f4ee, #fe2c55);
+}
+
+.center-btn i {
+  position: relative;
+  background: white;
+  color: black;
+  border-radius: 10px;
+  padding: 4px 12px;
+  font-size: 1.1rem;
+}
+
+/* badge Posta in arrivo */
+.bottom-nav .inbox {
+  position: relative;
+}
+
+.bottom-nav .inbox .badge {
+  position: absolute;
+  top: -2px;
+  right: -8px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: #fe2c55;
+  color: #fff;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* caption sotto */
+.caption {
+  margin-top: 4px;
+  font-size: 0.75rem;
+  padding: 1rem 0 2rem
+}
+
+

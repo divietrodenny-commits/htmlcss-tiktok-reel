@@ -1,79 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="it">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bool Tok</title>
   <link rel="icon" href="assets/img/booltok_logo.png">
-
-
+  <link rel="stylesheet" href="./css/solution.css">
   <!-- Bootstrap Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-
 
   <!-- TikTok Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="./css/solution.css">
 </head>
-
 <body>
-  <!-- Container della pagina, necessario per via del layout particolare -->
-  <div class="reel-page debug">
-    <video src="assets/video/coder.mp4" autoplay muted loop></video>
+ <div class="reel-page">
+  <video src="assets/video/coder.mp4" autoplay muted loop></video>
 
-    <!-- Header -->
-    <header class="reel-header">
-      <div class="left">
-        <i class="bi bi-play-btn"></i>
-      </div>
-      <!-- /.left -->
-      <div class="middle">
-        <ul>
-          <li><a href="">Esplora</a></li>
-          <li><a href=""></a>Seguiti</li>
-          <li><a href=""></a>Per te</li>
-        </ul>
-      </div>
-      <!-- /.middle -->
-      <div class="right"></div>
-      <!-- /.right -->
-    </header>
-
-    <!-- Sidebar -->
-    <div class="sidebar">
-      <img src="./assets/img/boolean_logo.png" alt="Boolean Logo">
-      <div class="plus_circle">+</div>
-      <div class="icon_image">
-        <i class="bi bi-plus-circle-fill"></i>
-      </div>
-
-      <div class="side_icons">
-
-
-        <i class="bi bi-heart-fill"></i>
-
-        <i class="bi bi-chat-dots-fill"></i>
-        <i class="bi bi-bookmark-fill"></i>
-        <i class="bi bi-sign-turn-slight-right-fill"></i>
-      </div>
+  <!-- HEADER -->
+  <header class="reel-header">
+    <div class="left">
+      <i class="bi bi-play-btn-fill"></i>
     </div>
 
-    <!-- Footer -->
-    <footer>
+    <div class="middle">
+      <ul>
+        <li><a href="#">Esplora</a></li>
+        <li class="has-dot"><a href="#">Seguiti</a></li>
+        <li class="active"><a href="#">Per te</a></li>
+      </ul>
+    </div>
+
+    <div class="right">
+      <i class="bi bi-search"></i>
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="avatar">
+      <img src="./assets/img/boolean_logo.png" alt="Boolean Logo">
+      <div class="plus_circle">+</div>
+    </div>
+
+    <div class="side_icons">
+      <button>
+        <i class="bi bi-heart-fill"></i>
+        <span>588</span>
+      </button>
+      <button>
+        <i class="bi bi-chat-dots-fill"></i>
+        <span>13</span>
+      </button>
+      <button>
+        <i class="bi bi-bookmark-fill"></i>
+        <span>638</span>
+      </button>
+      <button>
+        <i class="bi bi-sign-turn-slight-right-fill"></i>
+        <span>491</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- FOOTER -->
+  <footer class="reel-footer">
+     <div class="caption">
       <h4>boolean.careers</h4>
-      <p>Prova il Fundamentals Camp. 20 ore di corso gratuito per...<bolt> Vedi altro</bolt>
-      </p>
+      <p>Prova il Fundamentals Camp. 20 ore di corso gratuito per... <span class="more">Vedi altro</span></p>
+    </div>
+    <nav class="bottom-nav">
+  <a href="#" class="active">
+    <i class="bi bi-house-door-fill"></i>
+    <span>Home</span>
+  </a>
 
-    </footer>
-  </div>
+  <a href="#">
+    <i class="bi bi-people-fill"></i>
+    <span>Amici</span>
+  </a>
 
-</body>
+  <button class="center-btn">
+    <span class="center-btn-bg"></span>
+    <i class="bi bi-plus-lg"></i>
+  </button>
 
-</html>
+  <a href="#" class="inbox">
+    <i class="bi bi-chat-dots-fill"></i>
+    <span>Posta in arrivo</span>
+    <span class="badge">19</span>
+  </a>
+
+  <a href="#" class="profile-tab">
+    <i class="bi bi-person-circle"></i>
+    <span>Profilo</span>
+  </a>
+</nav>
+
+
+   
+  </footer>
+</div>
